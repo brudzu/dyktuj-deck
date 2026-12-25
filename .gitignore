@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+build/
+artifacts/
+bin/
+dist/
+*.wav
+*.db*
+*.bin
+.env
