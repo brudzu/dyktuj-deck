@@ -1,0 +1,10 @@
+{
+  "name": "Dyktuj",
+  "author": "brudzu",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["utility", "voice", "notes", "offline"],
+    "description": "Record microphone notes, attach game screenshots and transcribe locally with Whisper on Steam Deck."
+  }
+}
